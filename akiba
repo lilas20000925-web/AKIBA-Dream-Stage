@@ -1,0 +1,65 @@
+export default function AkibaReservationSystem() {
+  const slots = [
+    "10:00〜10:20",
+    "10:30〜10:50",
+    "11:00〜11:20",
+    "11:30〜11:50",
+    "13:00〜13:20",
+    "13:30〜13:50",
+    "14:00〜14:20",
+    "14:30〜14:50",
+  ];
+
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-red-950 via-black to-zinc-950 text-white p-6">
+      <div className="max-w-3xl mx-auto">
+        <div className="text-center mb-8">
+          <h1 className="text-4xl font-bold text-red-400 drop-shadow-[0_0_12px_rgba(255,0,0,0.8)]">
+            AKIBA Dream Stage
+          </h1>
+          <p className="text-lg text-yellow-300 mt-2">
+            ― 君の夢が光りだす ―
+          </p>
+        </div>
+
+        <div className="bg-zinc-900/90 rounded-3xl p-6 shadow-2xl border-4 border-red-500">
+          <h2 className="text-2xl font-semibold mb-4 text-red-300">
+            カラオケ予約受付
+          </h2>
+
+          <div className="flex justify-center mt-6">
+            <a
+              href="https://calendar.app.google/ScnUxa4Dc8ADuSim8"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-red-500 hover:bg-red-400 transition px-10 py-5 rounded-2xl font-bold text-2xl inline-block shadow-[0_0_25px_rgba(255,0,0,0.8)] border-2 border-white"
+            >
+              🎤 予約する 🎤
+            </a>
+          </div>
+
+          <div className="text-center mt-6 text-zinc-300">
+            ご予約はGoogle Calendarから受け付けています
+          </div>
+        </div>
+
+        <div className="mt-8 bg-zinc-900/90 rounded-3xl p-6 border-4 border-yellow-500">
+          <h2 className="text-2xl font-semibold mb-4 text-yellow-300">
+            ご利用案内
+          </h2>
+
+          <ul className="space-y-2 text-zinc-200">
+            <li>🎤 予約制でのご案内となります</li>
+            <li>🎶 音量にご配慮ください</li>
+            <li>🚃 専攻別イントロクイズも開催！</li>
+            <li>📻 ラジオトーク参加者募集中！</li>
+          </ul>
+        </div>
+
+        <div className="text-center mt-10 text-zinc-500 text-sm">
+          AKIBA Dream Stage Karaoke Reservation System
+        </div>
+      </div>
+    </div>
+  );
+}
